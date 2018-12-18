@@ -4,7 +4,7 @@
   Cilj igre je zagraditi sve ratrčane ovce (u što manji prostor).
   Požurite dok ne padne noć!
 
-Igrica se radi u programskom jeziku C i pomoću biblioteke Open-GL.
+Igrica se radi u programskom jeziku C i pomoću biblioteke OpenGL.
 
 
                                                 By _Milena Stojić_
