@@ -1,16 +1,10 @@
-Welcome to the RG61-stado wiki!
-Report 0:
+**# Projekat iz Računarske grafike - Igrica "Stado"*# 
 
-Protekla nedelja:
-Ove nedelje usled ostalih obaveza nije uradjeno nista dalje
-od osnovne strukture programa, header- fajlova i najosnovnijeg 
-postavljanja scene.
+* Da li možete da sačuvate sve ovce i dovedete ih kući žive? 🐑
+  Cilj igre je zagraditi sve ratrčane ovce (u što manji prostor).
+  Požurite dok ne padne noć!
 
-Plan za narednu nedelju:
-Sve sto je bilo planirano za ovu nedelju, a nije odradjeno
-(postavljanje osnovne ploce, osvetljenja i objekata(za sada kugli) koji
-ce se kretati po njoj), implementacija kotrljanja kugli uz implementiranu brzinu za
-svaki nivo. Moguce je da ce biti mesta za malo doterivanja samih detalja.
-Navedeno je minimum planiranog za narednu nedelju.
+Igrica se radi u programskom jeziku C i pomoću biblioteke Open-GL.
 
-![](https://github.com/MATF-RG18/RG61-stado/blob/master/printscreen_0.png)
+
+                                                By _Milena Stojić_
