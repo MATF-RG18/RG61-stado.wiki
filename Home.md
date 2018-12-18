@@ -1,4 +1,4 @@
-**# Projekat iz Računarske grafike - Igrica "Stado"*# 
+# Projekat iz Računarske grafike - Igrica "Stado" 🐑
 
 * Da li možete da sačuvate sve ovce i dovedete ih kući žive? 🐑
   Cilj igre je zagraditi sve ratrčane ovce (u što manji prostor).
