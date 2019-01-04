@@ -6,6 +6,7 @@
    - Sasvim neočekivano za ovu nedelju. Usled problema kojih sam imala pri implementaciji funkcije zatvaranja, privremeno sam pravila pauzu u radu na tom delu projekta i umesto toga sam geometrijski modelirala ovcu van samog projekta i posle je ubacila u samu igru. Implementirane su tako da zauzimaju približno istu zapreminu kao što su zauzimale kugle da bi i na njih bila primenljiva identična funkcija za detekciju kolizije (čija je implementacija ostala za nostalgične i koja se može aktivirati izborom odgovarajuće opcije iz komandne linije). Implementirano je i njeno kretanje('skakutanje') koje ću morati malo da popravim da bi bilo frekventnije i izgledalo uverljivije. :) 
 
 * Plan za narednu nedelju:
+
 Kao što je već navedeno, popravljanje preciznosti funkcionalnosti za zatvaranje ovaca i rad na položaju kamere. Nadam se da ću stići da uvedem i merenje vremena. Definitivno ću morati da prilagodim brzinu kretanja iscrtavajućeg objekta.
 
 Trenutno stanje programa:
