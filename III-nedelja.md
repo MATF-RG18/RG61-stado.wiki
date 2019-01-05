@@ -12,5 +12,8 @@ Kao što je već navedeno, popravljanje preciznosti funkcionalnosti za zatvaranj
 Trenutno stanje programa:
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3a.png)
 
+Željeni ishod igre :)
+![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3d.png)
+
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3b.png)
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3c.png)
