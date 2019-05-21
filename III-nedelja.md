@@ -11,10 +11,10 @@
 Dalji rad na funkciji zatvaranja delova terena. Nadam se da ću stići da uvedem i merenje vremena.
 
 ## 💻 Trenutno stanje programa:
-![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3a.png)
+<img src="https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3a.png"  width = "900" >
 
 Željeni ishod igre :)
-![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3d.png)
+<img src="https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3d.png" width = "900">
 
-![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3b.png)
-![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3c.png)
+<img src= "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3b.png" width= "400">
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3c.png" width="400">
