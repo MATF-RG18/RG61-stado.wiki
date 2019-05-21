@@ -1,3 +1,4 @@
+# Report posle treće nedelje rada na projektu
 ## ✅ Urađeno tokom ove nedelje:
    * Delimično je implementirana funkcija zatvaranja delova terena. Radi bez skretanja i već sada igrica može da se igra bez bodova i vremenskog ograničenja.
 
