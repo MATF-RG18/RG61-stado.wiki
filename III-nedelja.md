@@ -6,7 +6,7 @@
 
    * Neplanirano za ovu nedelju. Usled problema kojih sam imala pri implementaciji funkcije zatvaranja, napravila sam pauzu u radu na tom delu projekta i umesto toga sam geometrijski modelirala ovcu van samog projekta i posle je ubacila u samu igru. Implementirane su tako da zauzimaju približno istu zapreminu kao što su zauzimale kugle da bi i na njih bila primenljiva identična funkcija za detekciju kolizije.
 
-## 📝 Plan za narednu nedelju:
+## :memo: Plan za narednu nedelju:
 
 Dalji rad na funkciji zatvaranja delova terena. Nadam se da ću stići da uvedem i merenje vremena.
 
