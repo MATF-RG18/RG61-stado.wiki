@@ -1,18 +1,19 @@
 # Report posle druge nedelje rada na projektu
-*  - Kompletno refaktorisan kod ✔️
-   - Uvedene i ostale kugle na sceni ✔️
-      Broj kugli koji se iscrtava zavisi od unetog
-      parametra korisnika. Izmenjen je i način 
-      čuvanja podataka o kuglama u igri.
-   - Obrađena je kolizija svih objekata na sceni ✔️
+## ✅ Urađeno tokom ove nedelje:
+  * Kompletno refaktorisan kod 
+  * Uvedene i ostale kugle na sceni. 
+    Broj kugli koji se iscrtava zavisi od unetog
+    parametra korisnika. Izmenjen je i način 
+    čuvanja podataka o kuglama u igri.
+  * Obrađena je kolizija svih objekata na sceni.
    
-   Plus, iscrtan je i objekat iznad terena koji će zatvarati
+  * Plus, iscrtan je i objekat iznad terena koji će zatvarati
    kugle i implementirane su kontrole njegovog kretanja. Uvedena
    je i kontrola '_Pause_' pomoću koje igrač može pauzirati igru. 
 
-* Plan za narednu nedelju:
+## 📝 Plan za narednu nedelju:
 
 Implementiraću kompletnu funkcionalnost zatvaranja kugli. 
 
-Trenutno stanje programa:
+## 💻 Trenutno stanje programa:
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_2.png)  
