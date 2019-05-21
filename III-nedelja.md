@@ -16,5 +16,5 @@ Dalji rad na funkciji zatvaranja delova terena. Nadam se da ću stići da uvedem
 Željeni ishod igre :)
 <img src="https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3d.png" width = "900">
 
-<img src= "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3b.png" width= "400">
-<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3c.png" width="400">
+<img src= "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3b.png" width= "300">
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_3c.png" width="300">
