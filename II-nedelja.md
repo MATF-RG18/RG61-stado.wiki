@@ -11,7 +11,7 @@
    kugle i implementirane su kontrole njegovog kretanja. Uvedena
    je i kontrola '_Pause_' pomoću koje igrač može pauzirati igru. 
 
-## 📝 Plan za narednu nedelju:
+## :memo: Plan za narednu nedelju:
 
 Implementiraću kompletnu funkcionalnost zatvaranja kugli. 
 
