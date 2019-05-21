@@ -1,6 +1,6 @@
 # Report posle druge nedelje rada na projektu
 ## ✅ Urađeno tokom ove nedelje:
-  * Kompletno refaktorisan kod 
+  * Kompletno restruktuiran kod 
   * Uvedene i ostale kugle na sceni. 
     Broj kugli koji se iscrtava zavisi od unetog
     parametra korisnika. Izmenjen je i način 
