@@ -18,4 +18,4 @@
 
 ## 💻 Trenutno stanje programa
 
-![Trenutno stanje programa - Padanje noći](PrintScreens/pada_noc_4_report.gif)
+![](PrintScreens/pada_noc_4_report.gif)
