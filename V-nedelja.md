@@ -19,6 +19,11 @@ Nije ostalo još previše posla. Generalno, eventualno još malo dolepšavanja i
 
 * Na još jedan predlog prijatelja ću dodati i tarabu koja će se iscrtati oko ovaca u 'pobedničkoj sceni'.
 
-## 💻 Trenutno stanje programa: (*napomena*: namerno odabrana 1 ovca i najlakši nivo da bi se uspešno demonstriralno zatvaranje sa skretanjem)
+## 💻 Trenutno stanje programa: 
+(*napomena*: namerno odabrana 1 ovca i najlakši nivo da bi se uspešno demonstriralno zatvaranje sa skretanjem)
 
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/uspesna_partija_5_report.gif)
+
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_scythe_5_report.png" width = "400" />
+
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_5_evening.png" width = "500" />
