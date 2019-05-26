@@ -7,7 +7,7 @@
 
 * Popravljene brzine po nivoima. Na prvom nivou je smanjena, na drugom i trećem je stara brzina sa prvog nivoa (ali se na trećem nivou traži manja slobodna površina za ovce), na četvrtom i petom je četiri puta veća brzina i najmanja slobodna površina se traži na petom nivou. 
 
-* Dodati komentari u kodu, izbrisana bespotrebna zaglavlja iz datoteka i ispravljena sitna greška u sabiranju poena. 
+* Dodati komentari u kodu, izbrisana bespotrebna zaglavlja iz datoteka i ispravljena sitna neprimećena greška u sabiranju poena. 
 
 #### Dodato još:
 
