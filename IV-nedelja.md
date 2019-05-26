@@ -19,3 +19,7 @@
 ## 💻 Trenutno stanje programa:
 
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/pada_noc_4_report.gif)
+
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/PrintScreen_2_night_near__4_report.png" width = "500" />
+
+<img src = "https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/PrintScreen_3_night_near__4_report.png" width = "700" />
