@@ -23,4 +23,8 @@ Ovo bi bio poslednji report što se tiče samog projekta u okviru kursa. U realn
 
 ![](https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Pobeda_6_Report.gif)
 
+<img src="https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_6_winning_one_sheep.png" width = "500" />
+
+<img src="https://github.com/MATF-RG18/RG61-stado/blob/master/PrintScreens/Printscreen_6_winning_3_sheeps.png" width = "1000" />
+
 
