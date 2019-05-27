@@ -17,7 +17,7 @@ Nije ostalo još previše posla. Generalno, eventualno još malo dolepšavanja i
 
 * Rad na nivoima. Brzina ovaca u prvom nivou koji je po pravilu najlakši nije toliko mala, a u višim nivoima nije realna ni za profesionalce :grin: . Od obožavalaca ove igre (koji su već imali priliku da se zabave i izvešte) sam dobila predlog da na nekim nivoima samo smanjim procenat dopuštene slobodne površine za pobedu, umesto da na svakom nivou povećavam brzinu ovaca. Slažem se da je najbolje da tu bude kompromis oba pristupa, da na nekim nivoima malo povećam brzinu, a da na poslednja 2 ili 3 smanjim slobodnu površinu.
 
-* Na još jedan predlog prijatelja ću dodati i tarabu koja će se iscrtati oko ovaca u 'pobedničkoj sceni'.
+* Na još jedan predlog vrlo dobrog prijatelja ću dodati i tarabu koja će se iscrtati oko ovaca u 'pobedničkoj sceni'.
 
 ## 💻 Trenutno stanje programa: 
 (*napomena*: namerno odabrana 1 ovca i najlakši nivo da bi se uspešno demonstriralno zatvaranje sa skretanjem)
